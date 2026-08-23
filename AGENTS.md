@@ -20,9 +20,10 @@ Phạm vi chức năng dài hạn:
 
 ## Hiện trạng codebase (cập nhật khi đổi)
 
-- Repo này từng gần trống; nguồn app chính đã có dạng **một file HTML** (`sy-cuong-pro.html` / folder **SC COACH** trên máy Mac của chủ repo).
+- App coach hiện có trong repo: `apps/coach/sy-cuong-pro.html` (Sỹ Cường Pro / Giáo Án Pro).
+- Cloud env config: `.cursor/environment.json` (install kiểm tra Node/pnpm/Python).
 - App hiện tại: canvas SVG pitch, AI Coach (Gemini / Anthropic), animation, lưu localStorage, xuất PDF qua in trình duyệt.
-- **Chưa có:** monorepo web/desktop/mobile, auth cloud, thư viện bài tập CMS, phân tích video, deploy production.
+- **Chưa có:** monorepo web/desktop/mobile đầy đủ, auth cloud, thư viện bài tập CMS, phân tích video, deploy production.
 
 Khi scaffold xong, cập nhật mục này và ghi rõ lệnh chạy thật.
 
@@ -69,9 +70,11 @@ Nếu user không nêu phase: hỏi trước khi build lớn; mặc định ch�
 Ghi lệnh thật vào đây sau khi scaffold. Tạm thời:
 
 ```bash
-# Mở bản HTML hiện tại (nếu có file trong repo)
-# open sy-cuong-pro.html   # macOS
-# hoặc serve bằng trình duyệt / static server
+# Mở bảng chiến thuật hiện tại (macOS)
+open apps/coach/sy-cuong-pro.html
+
+# Hoặc static server
+pnpm dlx serve apps/coach -p 4173
 ```
 
 Khi có `package.json`:

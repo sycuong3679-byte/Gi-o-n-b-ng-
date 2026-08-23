@@ -1,0 +1,3 @@
+{
+  "install": "node -v\npnpm -v\npython3 -V\necho \"SC Coach cloud environment ready\""
+}
